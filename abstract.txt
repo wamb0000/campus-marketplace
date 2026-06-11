@@ -1,0 +1,44 @@
+ABSTRACT
+
+PROJECT TITLE : KUuza - A Web-Based Platform to Promote Campus Trade and
+                Student Side Hustles in Kenyatta University
+STUDENT       : Abigael Wambui Mbugua  (J17/0983/2022)
+SUPERVISOR    : Dr. Lucy Gitau
+ACADEMIC YEAR : 2025/2026
+
+University campuses are vibrant economic ecosystems where students engage in
+informal trade, freelance services, and small businesses as a means of meeting
+their financial needs and gaining entrepreneurial experience. However, the lack
+of a structured, reliable, and accessible platform makes it difficult for
+students to advertise, discover, and transact safely within the campus
+community. Most trade happens through informal word-of-mouth channels,
+WhatsApp groups, or physical notice boards, which limits reach, creates
+trust issues, and results in missed opportunities.
+
+KUuza is a web-based marketplace platform designed specifically for students
+at Kenyatta University to address these challenges. The system provides a
+centralized digital space where students can list products and services for
+sale, browse offerings from fellow students, communicate with sellers, and
+complete transactions securely - all within a trusted campus network.
+
+The platform features user registration and authentication using JWT-based
+security, a product and services listings module with image uploads, a real-
+time messaging and notifications system powered by WebSockets, an integrated
+M-Pesa payment gateway (Daraja API) to facilitate seamless mobile money
+transactions, and a reviews and ratings system to promote trust among buyers
+and sellers. An AI-powered assistant built on Google Gemini provides users
+with smart recommendations and support.
+
+The backend is developed using Django and Django REST Framework with a
+PostgreSQL database, while the frontend is built with React, Vite, and
+Tailwind CSS for a responsive and modern user experience. The admin panel
+provides oversight and moderation tools to ensure the marketplace remains
+safe and organized.
+
+KUuza aims to empower Kenyatta University students by formalizing and
+digitizing campus trade, reducing reliance on informal channels, and
+fostering a culture of student entrepreneurship. By leveraging technologies
+that students already use - mobile payments, social networking, and AI - the
+platform bridges the gap between student side hustles and professional digital
+commerce, ultimately contributing to the financial independence and
+entrepreneurial growth of the campus community.
